@@ -23,43 +23,43 @@ GitHub Action (daily cron)
 
 <!-- LATEST:START -->
 
-### Claude Code 2.1.332: Vylepšené MCP a stabilnější práce 🚀 | Claude Code 2.1.332: Better MCP support and rock-solid stability 🚀
+### Claude Code 2.1.334: Lepší vyhledávání a velká vylepšení 🚀 | Claude Code 2.1.334: Search, stability, and UI polish 🚀
 
-_Claude Code v2.1.332 — 2026-11-25_
+_Claude Code v2.1.334 — 2026-12-02_
 
-## Claude Code 2.1.332: Vylepšené MCP a stabilnější práce 🚀
+## Claude Code 2.1.334: Lepší vyhledávání a velká vylepšení 🚀
 
-**TL;DR** — Tato aktualizace přináší podporu pro MCP servery, chytřejší správu paměti a desítky oprav pro plynulejší vývoj.
+**TL;DR** — Nová verze přináší vyhledávání v modelech, vylepšenou podporu pro Windows na Arm a spoustu oprav stability.
 
-**⭐ Highlight of the release** — Nyní můžete přímo v menu `/` využívat schopnosti (skills) z připojených MCP serverů, což výrazně rozšiřuje možnosti Claude Code.
+**⭐ Highlight of the release** — Nyní můžete v seznamu modelů pohodlně vyhledávat pomocí nového vyhledávacího pole, což oceníte zejména při práci s větším množstvím modelů.
 
 **What's new**
-* **MCP integrace:** Schopnosti z MCP serverů se zobrazují jako `server:skill`.
-* **Lepší stabilita:** Opravili jsme desítky příčin zamrzání terminálu a nadměrného využívání paměti.
-* **Chytřejší modely:** Vylepšené přepínání mezi modely a lepší podpora pro nejnovější verze (např. Sonnet 5.5).
-* **Vylepšené VS Code:** Hladší práce s historií, lepší zobrazení diffů a oprava drobných chyb v UI.
-* **Spolehlivější autentizace:** Jasnější chybové hlášky při problémech s přihlášením.
+* **Lepší ovládání:** Přidáno vyhledávání v `/model` a možnost nastavit velikost automatické komprese okna v `/config`.
+* **Windows na Arm:** Podpora pro `/desktop` a příkaz `claude --desktop`.
+* **Kód a recenze:** Podpora pro `REVIEW.md` na úrovni složek v `/code-review`.
+* **Stabilita:** Opraveny chyby při obnovování relací, problémy s mTLS certifikáty a chyby při práci s git worktrees.
+* **VS Code:** Nový vzhled chatu nyní obsahuje Mermaid diagramy, lepší zobrazení průběhu práce a snazší správu relací.
 
-**Why you'll care** — Váš Claude Code bude konečně méně „zamrzat“ při složitějších úkolech a díky podpoře MCP serverů získáte mnohem výkonnějšího pomocníka pro své projekty.
+**Why you'll care** — Tato aktualizace výrazně zrychluje navigaci v rozhraní a řeší celou řadu otravných drobných chyb, které vás dosud mohly zdržovat od práce.
 
-Ať se vám dnes kódování daří!
+Ať se vám dnes dobře kóduje!
 
 ---
 
-## Claude Code 2.1.332: Better MCP support and rock-solid stability 🚀
+## Claude Code 2.1.334: Search, stability, and UI polish 🚀
 
-**TL;DR** — This release brings beta MCP server support, significant performance improvements, and dozens of fixes to keep your workflow smooth.
+**TL;DR** — This release adds model searching, Windows on Arm support, and a massive list of stability improvements for your workflow.
 
-**⭐ Highlight of the release** — You can now access skills from MCP servers directly via the `/` menu, labeled as `server:skill` for easy discovery.
+**⭐ Highlight of the release** — You can now use a search box in the `/model` menu to quickly find specific models or IDs, saving you from scrolling through long lists.
 
 **What's new**
-* **MCP Integration:** Beta support for using external server skills directly in your chat.
-* **Performance Boosts:** Dozens of fixes for terminal freezes, memory leaks, and unresponsive sessions.
-* **Smarter Model Logic:** Improved fallback behavior and better support for the latest model versions like Sonnet 5.5.
-* **VS Code Refinements:** Smoother diff handling, better history navigation, and UI polish for a less cluttered experience.
-* **Clearer Feedback:** Better error reporting for login issues and saved-session status.
+* **Better configuration:** You can now set the auto-compact window size directly via `/config`.
+* **Windows on Arm:** Full support for `/desktop` and `claude --desktop`.
+* **Code Reviews:** Added support for folder-level `REVIEW.md` files.
+* **Reliability:** Fixed numerous session-resuming bugs, mTLS certificate handling, and git worktree inconsistencies.
+* **VS Code Updates:** The new chat look now supports Mermaid diagrams, improved progress tracking, and better session management.
 
-**Why you'll care** — You’ll spend less time troubleshooting the tool and more time building, thanks to improved stability and deeper integration with your custom MCP tools.
+**Why you'll care** — These changes make the tool feel faster and more reliable, especially if you juggle multiple models or work in complex repository structures.
 
 Happy coding!
 
