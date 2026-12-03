@@ -23,43 +23,47 @@ GitHub Action (daily cron)
 
 <!-- LATEST:START -->
 
-### Claude Code 2.1.334: Lepší vyhledávání a velká vylepšení 🚀 | Claude Code 2.1.334: Search, stability, and UI polish 🚀
+### Claude Code 2.1.335: Vylepšené ovládání a novinky pro vaši produktivitu 🚀 | Claude Code 2.1.335: Faster navigation and better tool integration 🚀
 
-_Claude Code v2.1.334 — 2026-12-02_
+_Claude Code v2.1.335 — 2026-12-03_
 
-## Claude Code 2.1.334: Lepší vyhledávání a velká vylepšení 🚀
+## Claude Code 2.1.335: Vylepšené ovládání a novinky pro vaši produktivitu 🚀
 
-**TL;DR** — Nová verze přináší vyhledávání v modelech, vylepšenou podporu pro Windows na Arm a spoustu oprav stability.
+**TL;DR** — Tato aktualizace přináší chytřejší našeptávání příkazů, lepší prohlížení souborů a desítky oprav pro plynulejší práci.
 
-**⭐ Highlight of the release** — Nyní můžete v seznamu modelů pohodlně vyhledávat pomocí nového vyhledávacího pole, což oceníte zejména při práci s větším množstvím modelů.
+**⭐ Hlavní novinka**
+Nyní můžete v terminálu (mimo VS Code) kliknout na cestu k souboru přímo v odpovědi Claude, čímž se soubor otevře v bočním panelu vedle chatu – ideální pro rychlou kontrolu kódu.
 
-**What's new**
-* **Lepší ovládání:** Přidáno vyhledávání v `/model` a možnost nastavit velikost automatické komprese okna v `/config`.
-* **Windows na Arm:** Podpora pro `/desktop` a příkaz `claude --desktop`.
-* **Kód a recenze:** Podpora pro `REVIEW.md` na úrovni složek v `/code-review`.
-* **Stabilita:** Opraveny chyby při obnovování relací, problémy s mTLS certifikáty a chyby při práci s git worktrees.
-* **VS Code:** Nový vzhled chatu nyní obsahuje Mermaid diagramy, lepší zobrazení průběhu práce a snazší správu relací.
+**Co je nového**
+* **Chytřejší našeptávání:** Příkazy jako `/model`, `/mcp` nebo `/config` nyní podporují doplňování tabulátorem.
+* **Snadnější správa MCP:** Přidejte vzdálené MCP servery přímo z terminálu pomocí `claude mcp add --web`.
+* **Vylepšený audit:** Nový příkaz `/claude-api harness-audit` pomáhá najít a opravit starší kód agentů.
+* **Lepší podpora Linuxu:** Přidána podpora pro `/desktop` přímo v prostředí Linuxu.
+* **Optimalizace pro Windows:** Vylepšená práce s Git Bash a lepší manipulace s dlouhými příkazy.
 
-**Why you'll care** — Tato aktualizace výrazně zrychluje navigaci v rozhraní a řeší celou řadu otravných drobných chyb, které vás dosud mohly zdržovat od práce.
+**Proč na tom záleží**
+Claude Code je zase o kus intuitivnější, od rychlejší navigace v terminálu až po méně třecích ploch při práci s projekty na různých operačních systémech.
 
-Ať se vám dnes dobře kóduje!
+Užijte si kódování s novou verzí!
 
 ---
 
-## Claude Code 2.1.334: Search, stability, and UI polish 🚀
+## Claude Code 2.1.335: Faster navigation and better tool integration 🚀
 
-**TL;DR** — This release adds model searching, Windows on Arm support, and a massive list of stability improvements for your workflow.
+**TL;DR** — This release introduces tab completion for commands, click-to-view file navigation, and a massive list of stability improvements.
 
-**⭐ Highlight of the release** — You can now use a search box in the `/model` menu to quickly find specific models or IDs, saving you from scrolling through long lists.
+**⭐ Highlight of the release**
+When working in a terminal outside of VS Code, you can now click any file path in a chat response to instantly view the file side-by-side with your conversation.
 
 **What's new**
-* **Better configuration:** You can now set the auto-compact window size directly via `/config`.
-* **Windows on Arm:** Full support for `/desktop` and `claude --desktop`.
-* **Code Reviews:** Added support for folder-level `REVIEW.md` files.
-* **Reliability:** Fixed numerous session-resuming bugs, mTLS certificate handling, and git worktree inconsistencies.
-* **VS Code Updates:** The new chat look now supports Mermaid diagrams, improved progress tracking, and better session management.
+* **Command auto-complete:** Tab completion is now available for `/model`, `/effort`, `/mcp`, and other common commands.
+* **Streamlined MCP:** Add remote MCP servers directly from your terminal with `claude mcp add --web`.
+* **Agent health:** Use `/claude-api harness-audit` to detect and fix legacy agent code that might be holding you back.
+* **Linux support:** Added native `/desktop` support for Linux environments.
+* **Windows polish:** Improved Git Bash command handling and fixed several path-related issues for a smoother experience.
 
-**Why you'll care** — These changes make the tool feel faster and more reliable, especially if you juggle multiple models or work in complex repository structures.
+**Why you'll care**
+These changes remove the friction of jumping between your editor and terminal, helping you stay in the flow while Claude handles the heavy lifting.
 
 Happy coding!
 
