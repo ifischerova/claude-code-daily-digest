@@ -23,47 +23,43 @@ GitHub Action (daily cron)
 
 <!-- LATEST:START -->
 
-### Claude Code 2.1.335: Vylepšené ovládání a novinky pro vaši produktivitu 🚀 | Claude Code 2.1.335: Faster navigation and better tool integration 🚀
+### Claude Code 2.1.336: Vylepšení pro týmy a hladší práce 🚀 | Claude Code 2.1.336: Enterprise polish and stability 🚀
 
-_Claude Code v2.1.335 — 2026-12-03_
+_Claude Code v2.1.336 — 2026-12-04_
 
-## Claude Code 2.1.335: Vylepšené ovládání a novinky pro vaši produktivitu 🚀
+## Claude Code 2.1.336: Vylepšení pro týmy a hladší práce 🚀
 
-**TL;DR** — Tato aktualizace přináší chytřejší našeptávání příkazů, lepší prohlížení souborů a desítky oprav pro plynulejší práci.
+**TL;DR** — Tato aktualizace přináší lepší podporu pro firemní správu, opravuje řadu chyb a zrychluje odezvu v terminálu i VS Code.
 
-**⭐ Hlavní novinka**
-Nyní můžete v terminálu (mimo VS Code) kliknout na cestu k souboru přímo v odpovědi Claude, čímž se soubor otevře v bočním panelu vedle chatu – ideální pro rychlou kontrolu kódu.
+**⭐ Highlight of the release** — Vylepšená podpora pro organizace spravované přes Anthropic Enterprise Admin Console, včetně flexibilnějšího přihlašování a správy nastavení.
 
-**Co je nového**
-* **Chytřejší našeptávání:** Příkazy jako `/model`, `/mcp` nebo `/config` nyní podporují doplňování tabulátorem.
-* **Snadnější správa MCP:** Přidejte vzdálené MCP servery přímo z terminálu pomocí `claude mcp add --web`.
-* **Vylepšený audit:** Nový příkaz `/claude-api harness-audit` pomáhá najít a opravit starší kód agentů.
-* **Lepší podpora Linuxu:** Přidána podpora pro `/desktop` přímo v prostředí Linuxu.
-* **Optimalizace pro Windows:** Vylepšená práce s Git Bash a lepší manipulace s dlouhými příkazy.
+**What's new**
+*   **Firemní správa:** Lepší integrace s podnikovými konzolemi, včetně podpory vlastních URL pro Bedrock a další cloudové platformy.
+*   **Produktivita:** Vyhledávání v příkazech `/help` a přehlednější terminál s klikatelnými názvy souborů.
+*   **Stabilita:** Oprava zamrzání při rozsáhlých úpravách kódu a lepší správa dlouhotrvajících procesů.
+*   **VS Code:** Nové ovládací prvky v rozhraní, tlačítka pro rychlé akce a celkové zrychlení odezvy.
 
-**Proč na tom záleží**
-Claude Code je zase o kus intuitivnější, od rychlejší navigace v terminálu až po méně třecích ploch při práci s projekty na různých operačních systémech.
+**Why you'll care**
+Práce s Claude Code je teď stabilnější a předvídatelnější, a to zejména pokud pracujete v rámci firemních IT infrastruktur.
 
-Užijte si kódování s novou verzí!
+Ať se vám dnes v kódu daří!
 
 ---
 
-## Claude Code 2.1.335: Faster navigation and better tool integration 🚀
+## Claude Code 2.1.336: Enterprise polish and stability 🚀
 
-**TL;DR** — This release introduces tab completion for commands, click-to-view file navigation, and a massive list of stability improvements.
+**TL;DR** — This release brings robust support for managed organizations, a smoother VS Code experience, and dozens of stability fixes.
 
-**⭐ Highlight of the release**
-When working in a terminal outside of VS Code, you can now click any file path in a chat response to instantly view the file side-by-side with your conversation.
+**⭐ Highlight of the release** — Enhanced support for organizations managed via Anthropic's Enterprise Admin Console, including flexible base URL configurations and streamlined identity provider sign-ins.
 
 **What's new**
-* **Command auto-complete:** Tab completion is now available for `/model`, `/effort`, `/mcp`, and other common commands.
-* **Streamlined MCP:** Add remote MCP servers directly from your terminal with `claude mcp add --web`.
-* **Agent health:** Use `/claude-api harness-audit` to detect and fix legacy agent code that might be holding you back.
-* **Linux support:** Added native `/desktop` support for Linux environments.
-* **Windows polish:** Improved Git Bash command handling and fixed several path-related issues for a smoother experience.
+*   **Enterprise Features:** Better organizational control, including status line visibility and managed hooks for enterprise users.
+*   **Usability:** Searchable command lists in `/help`, clickable file names in the terminal, and artifact tracking for quick access.
+*   **Stability:** Resolved freezes during large file edits and improved handling of sluggish git worktrees.
+*   **VS Code:** A refined UI with new "Try again" flows, improved diff views, and faster session loading.
 
 **Why you'll care**
-These changes remove the friction of jumping between your editor and terminal, helping you stay in the flow while Claude handles the heavy lifting.
+Whether you're working in a complex enterprise environment or just want a snappier, more reliable coding assistant, this update removes the friction from your daily workflow.
 
 Happy coding!
 
