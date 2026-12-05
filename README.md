@@ -23,43 +23,47 @@ GitHub Action (daily cron)
 
 <!-- LATEST:START -->
 
-### Claude Code 2.1.336: Vylepšení pro týmy a hladší práce 🚀 | Claude Code 2.1.336: Enterprise polish and stability 🚀
+### Claude Code 2.1.337: Rychlejší pluginy a lepší ovládání 🚀 | Claude Code 2.1.337: Plugins in the terminal and UI polish 🚀
 
-_Claude Code v2.1.336 — 2026-12-04_
+_Claude Code v2.1.337 — 2026-12-05_
 
-## Claude Code 2.1.336: Vylepšení pro týmy a hladší práce 🚀
+## Claude Code 2.1.337: Rychlejší pluginy a lepší ovládání 🚀
 
-**TL;DR** — Tato aktualizace přináší lepší podporu pro firemní správu, opravuje řadu chyb a zrychluje odezvu v terminálu i VS Code.
+**TL;DR** — Tato aktualizace přináší instalaci pluginů přímo z terminálu, lepší stabilitu a spoustu oprav pro plynulejší práci.
 
-**⭐ Highlight of the release** — Vylepšená podpora pro organizace spravované přes Anthropic Enterprise Admin Console, včetně flexibilnějšího přihlašování a správy nastavení.
+**⭐ Hlavní novinka**
+Nyní můžete instalovat pluginy přímo z terminálu pomocí příkazu `/plugin install <adresa>`, což vám umožní přidat nové schopnosti bez nutnosti restartu nebo složitého nastavování.
 
-**What's new**
-*   **Firemní správa:** Lepší integrace s podnikovými konzolemi, včetně podpory vlastních URL pro Bedrock a další cloudové platformy.
-*   **Produktivita:** Vyhledávání v příkazech `/help` a přehlednější terminál s klikatelnými názvy souborů.
-*   **Stabilita:** Oprava zamrzání při rozsáhlých úpravách kódu a lepší správa dlouhotrvajících procesů.
-*   **VS Code:** Nové ovládací prvky v rozhraní, tlačítka pro rychlé akce a celkové zrychlení odezvy.
+**Co je nového**
+*   **Snadnější pluginy:** Instalujte pluginy přes git adresy a používejte je okamžitě.
+*   **Práce na pozadí:** Přidána možnost „Run in background“ pro úlohy, které nechcete mít stále na očích.
+*   **Lepší rozhraní:** Vylepšené ovládání oken (scroll, tlačítka) a přehlednější notifikace označené značkou `∷`.
+*   **Opravy VS Code:** Vyřešili jsme desítky drobných problémů s UI, zasekáváním kurzoru a spolehlivostí přihlašování.
+*   **Vyšší stabilita:** Opraveny pády při práci s dlouhými diffy a chyby v git operacích.
 
-**Why you'll care**
-Práce s Claude Code je teď stabilnější a předvídatelnější, a to zejména pokud pracujete v rámci firemních IT infrastruktur.
+**Proč vás to zajímá**
+Claude Code je nyní mnohem svižnější a méně „otravný“ při každodenním kódování, zejména pokud využíváte pluginy nebo pracujete v VS Code.
 
-Ať se vám dnes v kódu daří!
+Ať se vám dnes skvěle kóduje!
 
 ---
 
-## Claude Code 2.1.336: Enterprise polish and stability 🚀
+## Claude Code 2.1.337: Plugins in the terminal and UI polish 🚀
 
-**TL;DR** — This release brings robust support for managed organizations, a smoother VS Code experience, and dozens of stability fixes.
+**TL;DR** — This release brings terminal-based plugin installation, background task improvements, and a massive set of stability fixes.
 
-**⭐ Highlight of the release** — Enhanced support for organizations managed via Anthropic's Enterprise Admin Console, including flexible base URL configurations and streamlined identity provider sign-ins.
+**⭐ Highlight of the release**
+You can now install plugins directly from your terminal using `/plugin install <git address>`, letting you add new capabilities to your workflow in seconds without a restart.
 
 **What's new**
-*   **Enterprise Features:** Better organizational control, including status line visibility and managed hooks for enterprise users.
-*   **Usability:** Searchable command lists in `/help`, clickable file names in the terminal, and artifact tracking for quick access.
-*   **Stability:** Resolved freezes during large file edits and improved handling of sluggish git worktrees.
-*   **VS Code:** A refined UI with new "Try again" flows, improved diff views, and faster session loading.
+*   **Plugin power:** Quickly fetch and run plugins using git URLs or repository paths.
+*   **Background execution:** New "Run in background" option for tasks, keeping your main workspace clean.
+*   **Polished UI:** Improved scrolling, better button handling, and standardized `∷` markers for system notices.
+*   **VS Code fixes:** Resolved numerous UI glitches, cursor jumps, and authentication issues to make the extension feel native.
+*   **Stability:** Fixed various crashes related to large diffs, slow git status, and session handling.
 
 **Why you'll care**
-Whether you're working in a complex enterprise environment or just want a snappier, more reliable coding assistant, this update removes the friction from your daily workflow.
+Your coding flow will be smoother and less interrupted, with better tool management and a much more reliable experience inside VS Code.
 
 Happy coding!
 
