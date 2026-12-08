@@ -23,47 +23,45 @@ GitHub Action (daily cron)
 
 <!-- LATEST:START -->
 
-### Claude Code 2.1.337: Rychlejší pluginy a lepší ovládání 🚀 | Claude Code 2.1.337: Plugins in the terminal and UI polish 🚀
+### Claude Code 2.1.339: Novinky v ovládání a vylepšení pro VS Code 🚀 | Claude Code 2.1.339: Remote control and VS Code polish 🚀
 
-_Claude Code v2.1.337 — 2026-12-05_
+_Claude Code v2.1.339 — 2026-12-08_
 
-## Claude Code 2.1.337: Rychlejší pluginy a lepší ovládání 🚀
+## Claude Code 2.1.339: Novinky v ovládání a vylepšení pro VS Code 🚀
 
-**TL;DR** — Tato aktualizace přináší instalaci pluginů přímo z terminálu, lepší stabilitu a spoustu oprav pro plynulejší práci.
+**TL;DR** — Tato aktualizace přináší vzdálené ovládání, podporu modelu Haiku 3.5 a velkou nálož oprav pro plynulejší práci.
 
 **⭐ Hlavní novinka**
-Nyní můžete instalovat pluginy přímo z terminálu pomocí příkazu `/plugin install <adresa>`, což vám umožní přidat nové schopnosti bez nutnosti restartu nebo složitého nastavování.
+Nové „Vzdálené ovládání“ (Remote Control) a příkazy `/background` a `/fork` vám umožní efektivněji spravovat úlohy přímo v Code Mode a sledovat jejich výstup v reálném čase.
 
 **Co je nového**
-*   **Snadnější pluginy:** Instalujte pluginy přes git adresy a používejte je okamžitě.
-*   **Práce na pozadí:** Přidána možnost „Run in background“ pro úlohy, které nechcete mít stále na očích.
-*   **Lepší rozhraní:** Vylepšené ovládání oken (scroll, tlačítka) a přehlednější notifikace označené značkou `∷`.
-*   **Opravy VS Code:** Vyřešili jsme desítky drobných problémů s UI, zasekáváním kurzoru a spolehlivostí přihlašování.
-*   **Vyšší stabilita:** Opraveny pády při práci s dlouhými diffy a chyby v git operacích.
+*   Podpora modelu Haiku 3.5 na Bedrocku, Vertexu a Foundry.
+*   Chytřejší dialogy při přepínání mezi účty a organizacemi.
+*   Vylepšené rozhraní ve VS Code: vyhledávání v chatu, návrhy úloh a lepší správa relací.
+*   Opravy stability, včetně lepších oprav souborů s různými konci řádků (CRLF/LF) a spolehlivější práce s vícenásobným vložením textu.
 
-**Proč vás to zajímá**
-Claude Code je nyní mnohem svižnější a méně „otravný“ při každodenním kódování, zejména pokud využíváte pluginy nebo pracujete v VS Code.
+**Proč vás to bude zajímat**
+Claude Code je nyní stabilnější, lépe spolupracuje s vaším prostředím a dává vám větší kontrolu nad tím, jak běží vaše automatizované úlohy.
 
 Ať se vám dnes skvěle kóduje!
 
 ---
 
-## Claude Code 2.1.337: Plugins in the terminal and UI polish 🚀
+## Claude Code 2.1.339: Remote control and VS Code polish 🚀
 
-**TL;DR** — This release brings terminal-based plugin installation, background task improvements, and a massive set of stability fixes.
+**TL;DR** — This release brings Remote Control, Haiku 3.5 support, and a massive list of fixes to make your workflow smoother.
 
 **⭐ Highlight of the release**
-You can now install plugins directly from your terminal using `/plugin install <git address>`, letting you add new capabilities to your workflow in seconds without a restart.
+We’ve added Remote Control, along with `/background` and `/fork` commands, giving you real-time visibility and better management for your long-running tasks in Code Mode.
 
 **What's new**
-*   **Plugin power:** Quickly fetch and run plugins using git URLs or repository paths.
-*   **Background execution:** New "Run in background" option for tasks, keeping your main workspace clean.
-*   **Polished UI:** Improved scrolling, better button handling, and standardized `∷` markers for system notices.
-*   **VS Code fixes:** Resolved numerous UI glitches, cursor jumps, and authentication issues to make the extension feel native.
-*   **Stability:** Fixed various crashes related to large diffs, slow git status, and session handling.
+*   Haiku 3.5 is now available via Bedrock, Vertex, and Foundry.
+*   Smarter account-switching prompts to keep your sessions organized.
+*   Major VS Code improvements, including in-chat search, task suggestions, and a more responsive UI.
+*   A huge batch of stability fixes, ranging from better line-ending handling to improved session persistence during reloads.
 
 **Why you'll care**
-Your coding flow will be smoother and less interrupted, with better tool management and a much more reliable experience inside VS Code.
+Everything feels snappier and more reliable, especially if you use VS Code or run background tasks that need constant monitoring.
 
 Happy coding!
 
