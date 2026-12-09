@@ -23,47 +23,47 @@ GitHub Action (daily cron)
 
 <!-- LATEST:START -->
 
-### Claude Code 2.1.339: Novinky v ovládání a vylepšení pro VS Code 🚀 | Claude Code 2.1.339: Remote control and VS Code polish 🚀
+### Aktualizace Claude Code 2.1.340 je tady 🚀 | Claude Code 2.1.340 is here 🚀
 
-_Claude Code v2.1.339 — 2026-12-08_
+_Claude Code v2.1.340 — 2026-12-09_
 
-## Claude Code 2.1.339: Novinky v ovládání a vylepšení pro VS Code 🚀
+## Aktualizace Claude Code 2.1.340 je tady 🚀
 
-**TL;DR** — Tato aktualizace přináší vzdálené ovládání, podporu modelu Haiku 3.5 a velkou nálož oprav pro plynulejší práci.
+**TL;DR** — Tato verze přináší vylepšenou stabilitu, podporu Google přihlašování pro firemní účty a řadu oprav pro hladší zážitek z práce.
 
 **⭐ Hlavní novinka**
-Nové „Vzdálené ovládání“ (Remote Control) a příkazy `/background` a `/fork` vám umožní efektivněji spravovat úlohy přímo v Code Mode a sledovat jejich výstup v reálném čase.
+Nyní můžete využívat přihlašování přes Google pro organizace využívající Vertex AI, což zjednodušuje správu přístupů bez nutnosti manuálního nastavování gcloud pověření.
 
 **Co je nového**
-*   Podpora modelu Haiku 3.5 na Bedrocku, Vertexu a Foundry.
-*   Chytřejší dialogy při přepínání mezi účty a organizacemi.
-*   Vylepšené rozhraní ve VS Code: vyhledávání v chatu, návrhy úloh a lepší správa relací.
-*   Opravy stability, včetně lepších oprav souborů s různými konci řádků (CRLF/LF) a spolehlivější práce s vícenásobným vložením textu.
+*   **Správa a bezpečnost:** Administrátoři mohou nyní uzamknout úroveň úsilí (effort level) a vyžadovat načtení nastavení organizace.
+*   **Vyšší stabilita:** Opravili jsme desítky chyb, včetně pádů na macOS s čipy Apple, problémů s Git příkazy a zamrzání při práci s dlouhými soubory.
+*   **Vylepšení pro Windows:** Snížili jsme paměťovou náročnost o 25 % a opravili problémy s nástroji MCP a síťovými disky.
+*   **Web a VS Code:** Vylepšili jsme odezvu v prohlížeči a stabilitu rozšíření pro VS Code.
 
-**Proč vás to bude zajímat**
-Claude Code je nyní stabilnější, lépe spolupracuje s vaším prostředím a dává vám větší kontrolu nad tím, jak běží vaše automatizované úlohy.
+**Proč na tom záleží**
+Claude Code je nyní spolehlivější, bezpečnější pro firemní nasazení a celkově rychlejší – ať už pracujete lokálně, nebo v cloudu.
 
-Ať se vám dnes skvěle kóduje!
+Ať se vám dnes daří psát skvělý kód!
 
 ---
 
-## Claude Code 2.1.339: Remote control and VS Code polish 🚀
+## Claude Code 2.1.340 is here 🚀
 
-**TL;DR** — This release brings Remote Control, Haiku 3.5 support, and a massive list of fixes to make your workflow smoother.
+**TL;DR** — This update focuses on enterprise-grade security, improved Windows performance, and a massive set of reliability fixes to keep your workflow smooth.
 
 **⭐ Highlight of the release**
-We’ve added Remote Control, along with `/background` and `/fork` commands, giving you real-time visibility and better management for your long-running tasks in Code Mode.
+We’ve added Google sign-in for organizations using Vertex AI, making it easier than ever to manage your team's access via the Anthropic Enterprise Admin Console.
 
 **What's new**
-*   Haiku 3.5 is now available via Bedrock, Vertex, and Foundry.
-*   Smarter account-switching prompts to keep your sessions organized.
-*   Major VS Code improvements, including in-chat search, task suggestions, and a more responsive UI.
-*   A huge batch of stability fixes, ranging from better line-ending handling to improved session persistence during reloads.
+*   **Admin Controls:** Admins can now lock effort levels and enforce mandatory setting loads to ensure team compliance.
+*   **Windows Gains:** We’ve reduced memory usage by ~25% per session and fixed persistent issues with MCP tools and network drives.
+*   **Better Stability:** We squashed dozens of bugs, including crashes on Apple silicon, hangs during Git operations, and issues where long files caused the interface to freeze.
+*   **Platform Refinements:** Improved the VS Code extension experience and added live output for cloud sessions in the web interface.
 
 **Why you'll care**
-Everything feels snappier and more reliable, especially if you use VS Code or run background tasks that need constant monitoring.
+Your coding assistant is now more robust, predictable, and better equipped to handle complex enterprise environments without getting in your way.
 
-Happy coding!
+Happy coding, and enjoy the smoother experience!
 
 <!-- LATEST:END -->
 
