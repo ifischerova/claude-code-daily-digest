@@ -23,47 +23,45 @@ GitHub Action (daily cron)
 
 <!-- LATEST:START -->
 
-### Aktualizace Claude Code 2.1.340 je tady 🚀 | Claude Code 2.1.340 is here 🚀
+### Claude Code 2.1.341: Stabilita a hladší ovládání 🚀 | Claude Code 2.1.341: Better performance and stability 🚀
 
-_Claude Code v2.1.340 — 2026-12-09_
+_Claude Code v2.1.341 — 2026-12-10_
 
-## Aktualizace Claude Code 2.1.340 je tady 🚀
+## Claude Code 2.1.341: Stabilita a hladší ovládání 🚀
 
-**TL;DR** — Tato verze přináší vylepšenou stabilitu, podporu Google přihlašování pro firemní účty a řadu oprav pro hladší zážitek z práce.
+**TL;DR** — Tato aktualizace přináší desítky oprav chyb a vylepšení stability, díky kterým je Claude Code spolehlivější a rychlejší.
 
-**⭐ Hlavní novinka**
-Nyní můžete využívat přihlašování přes Google pro organizace využívající Vertex AI, což zjednodušuje správu přístupů bez nutnosti manuálního nastavování gcloud pověření.
+**⭐ Highlight of the release** — Výrazně jsme zrychlili a zefektivnili proces „komprimace“ (compaction) konverzací, takže Claude nyní zvládne velké projekty a spoustu obrázků bez zbytečného zasekávání.
 
-**Co je nového**
-*   **Správa a bezpečnost:** Administrátoři mohou nyní uzamknout úroveň úsilí (effort level) a vyžadovat načtení nastavení organizace.
-*   **Vyšší stabilita:** Opravili jsme desítky chyb, včetně pádů na macOS s čipy Apple, problémů s Git příkazy a zamrzání při práci s dlouhými soubory.
-*   **Vylepšení pro Windows:** Snížili jsme paměťovou náročnost o 25 % a opravili problémy s nástroji MCP a síťovými disky.
-*   **Web a VS Code:** Vylepšili jsme odezvu v prohlížeči a stabilitu rozšíření pro VS Code.
+**What's new**
+* **Lepší správa paměti:** Opravili jsme úniky paměti při úpravách velkých souborů.
+* **Stabilnější relace:** Vyřešili jsme problémy s padáním pozadí relací, synchronizací pluginů a odhlašováním vzdálených MCP serverů.
+* **Chytřejší ovládání:** Claude nyní lépe respektuje vaše nastavení a bezpečněji pracuje se soubory na Windows i macOS.
+* **Vylepšené UI v VS Code:** Psaní zpráv je nyní plynulejší a Claude lépe rozumí otevřeným souborům.
 
-**Proč na tom záleží**
-Claude Code je nyní spolehlivější, bezpečnější pro firemní nasazení a celkově rychlejší – ať už pracujete lokálně, nebo v cloudu.
+**Why you'll care**
+Claude Code je nyní mnohem stabilnější při dlouhodobé práci, lépe zvládá velké projekty a méně často vás bude obtěžovat technickými zádrhely.
 
-Ať se vám dnes daří psát skvělý kód!
+Ať se vám dnes skvěle kóduje!
 
 ---
 
-## Claude Code 2.1.340 is here 🚀
+## Claude Code 2.1.341: Better performance and stability 🚀
 
-**TL;DR** — This update focuses on enterprise-grade security, improved Windows performance, and a massive set of reliability fixes to keep your workflow smooth.
+**TL;DR** — This release is packed with dozens of fixes and performance improvements to make your workflow smoother and more reliable.
 
-**⭐ Highlight of the release**
-We’ve added Google sign-in for organizations using Vertex AI, making it easier than ever to manage your team's access via the Anthropic Enterprise Admin Console.
+**⭐ Highlight of the release** — We've significantly improved the speed and reliability of conversation compaction, meaning Claude now handles large projects and image-heavy chats without thrashing.
 
 **What's new**
-*   **Admin Controls:** Admins can now lock effort levels and enforce mandatory setting loads to ensure team compliance.
-*   **Windows Gains:** We’ve reduced memory usage by ~25% per session and fixed persistent issues with MCP tools and network drives.
-*   **Better Stability:** We squashed dozens of bugs, including crashes on Apple silicon, hangs during Git operations, and issues where long files caused the interface to freeze.
-*   **Platform Refinements:** Improved the VS Code extension experience and added live output for cloud sessions in the web interface.
+* **Memory & Stability:** Fixed memory leaks during large file edits and resolved issues with background sessions disconnecting or repeating tool calls.
+* **Better Integration:** Plugins and MCP servers are now more resilient, and VS Code chat is more responsive to your active editor state.
+* **Smart Defaults:** Claude now handles sandboxed commands more safely and respects your folder trust settings more consistently across platforms.
+* **UI Refinements:** Improved keyboard handling and visual feedback when Claude asks for your permission or plan approval.
 
 **Why you'll care**
-Your coding assistant is now more robust, predictable, and better equipped to handle complex enterprise environments without getting in your way.
+You’ll spend less time troubleshooting session state and more time building, thanks to a much more stable and predictable Claude Code experience.
 
-Happy coding, and enjoy the smoother experience!
+Happy coding!
 
 <!-- LATEST:END -->
 
