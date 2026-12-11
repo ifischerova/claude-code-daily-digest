@@ -23,43 +23,45 @@ GitHub Action (daily cron)
 
 <!-- LATEST:START -->
 
-### Claude Code 2.1.341: Stabilita a hladší ovládání 🚀 | Claude Code 2.1.341: Better performance and stability 🚀
+### Claude Code 2.1.346: Lepší stabilita a plynulejší práce 🚀 | Claude Code 2.1.346: Smoother workflows and better stability 🚀
 
-_Claude Code v2.1.341 — 2026-12-10_
+_Claude Code v2.1.346 — 2026-12-11_
 
-## Claude Code 2.1.341: Stabilita a hladší ovládání 🚀
+## Claude Code 2.1.346: Lepší stabilita a plynulejší práce 🚀
 
-**TL;DR** — Tato aktualizace přináší desítky oprav chyb a vylepšení stability, díky kterým je Claude Code spolehlivější a rychlejší.
+**TL;DR** — Tato aktualizace přináší desítky oprav stability, vylepšení sandboxu pro macOS a Linux a hladší integraci s VS Code.
 
-**⭐ Highlight of the release** — Výrazně jsme zrychlili a zefektivnili proces „komprimace“ (compaction) konverzací, takže Claude nyní zvládne velké projekty a spoustu obrázků bez zbytečného zasekávání.
+**⭐ Hlavní novinka**
+Nyní můžete v sandboxu na macOS povolit klonování a vytváření Git repozitářů přímo ve vašem projektu pomocí nastavení `sandbox.allowNewRepositories`.
 
-**What's new**
-* **Lepší správa paměti:** Opravili jsme úniky paměti při úpravách velkých souborů.
-* **Stabilnější relace:** Vyřešili jsme problémy s padáním pozadí relací, synchronizací pluginů a odhlašováním vzdálených MCP serverů.
-* **Chytřejší ovládání:** Claude nyní lépe respektuje vaše nastavení a bezpečněji pracuje se soubory na Windows i macOS.
-* **Vylepšené UI v VS Code:** Psaní zpráv je nyní plynulejší a Claude lépe rozumí otevřeným souborům.
+**Co je nového**
+* **Lepší kontrola:** Claude vás nyní upozorní, pokud při odinstalaci pluginu zůstala zachována tajná data nebo nastavení.
+* **Pokročilé sledování:** Přidali jsme podporu pro OpenTelemetry, která vám pomůže lépe ladit systémové prompty a chyby v trasování.
+* **Stabilita VS Code:** Opravili jsme ztrátu textu při restartu rozšíření a vylepšili reakce na souběžné úpravy souborů.
+* **Opravy sandboxu:** Vyřešili jsme problémy se zápisem do skrytých systémových složek na Linuxu a zlepšili chování macOS keychainu.
 
-**Why you'll care**
-Claude Code je nyní mnohem stabilnější při dlouhodobé práci, lépe zvládá velké projekty a méně často vás bude obtěžovat technickými zádrhely.
+**Proč na tom záleží**
+Claude Code je nyní mnohem spolehlivější při práci v komplexních prostředích a méně často vás „vyhodí“ ze soustředění díky opravám chyb, které způsobovaly nechtěné přerušení konverzací nebo ztrátu změn.
 
-Ať se vám dnes skvěle kóduje!
+Ať se vám dnes kódování daří!
 
 ---
 
-## Claude Code 2.1.341: Better performance and stability 🚀
+## Claude Code 2.1.346: Smoother workflows and better stability 🚀
 
-**TL;DR** — This release is packed with dozens of fixes and performance improvements to make your workflow smoother and more reliable.
+**TL;DR** — This release brings a massive wave of stability fixes, improved macOS sandbox capabilities, and a more robust VS Code experience.
 
-**⭐ Highlight of the release** — We've significantly improved the speed and reliability of conversation compaction, meaning Claude now handles large projects and image-heavy chats without thrashing.
+**⭐ Highlight of the release**
+We’ve added `sandbox.allowNewRepositories` for macOS, allowing sandboxed commands to clone or create Git repositories directly within your project.
 
 **What's new**
-* **Memory & Stability:** Fixed memory leaks during large file edits and resolved issues with background sessions disconnecting or repeating tool calls.
-* **Better Integration:** Plugins and MCP servers are now more resilient, and VS Code chat is more responsive to your active editor state.
-* **Smart Defaults:** Claude now handles sandboxed commands more safely and respects your folder trust settings more consistently across platforms.
-* **UI Refinements:** Improved keyboard handling and visual feedback when Claude asks for your permission or plan approval.
+* **Cleaner uninstalls:** Added warnings when uninstalling plugins to ensure you don't leave behind secrets or saved options.
+* **Better observability:** New OpenTelemetry support for system prompts and tool details makes debugging your sessions much easier.
+* **VS Code reliability:** Fixed issues where unsent text could be lost on restart and improved how Claude handles concurrent file edits.
+* **Sandbox hardening:** Resolved various edge cases with Git, SSH, and system path access across macOS and Linux.
 
 **Why you'll care**
-You’ll spend less time troubleshooting session state and more time building, thanks to a much more stable and predictable Claude Code experience.
+We've squashed dozens of pesky bugs that caused Claude to lose context, misinterpret commands, or struggle with large file operations, making your daily coding flow significantly more predictable.
 
 Happy coding!
 
