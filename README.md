@@ -23,45 +23,47 @@ GitHub Action (daily cron)
 
 <!-- LATEST:START -->
 
-### Claude Code 2.1.346: Lepší stabilita a plynulejší práce 🚀 | Claude Code 2.1.346: Smoother workflows and better stability 🚀
+### Claude Code 2.1.347: Lepší kontrola a chytřejší nástroje 🛠️ | Claude Code 2.1.347: Smarter safety and better control 🛠️
 
-_Claude Code v2.1.346 — 2026-12-11_
+_Claude Code v2.1.347 — 2026-12-14_
 
-## Claude Code 2.1.346: Lepší stabilita a plynulejší práce 🚀
+## Claude Code 2.1.347: Lepší kontrola a chytřejší nástroje 🛠️
 
-**TL;DR** — Tato aktualizace přináší desítky oprav stability, vylepšení sandboxu pro macOS a Linux a hladší integraci s VS Code.
+**TL;DR** — Tato aktualizace přináší lepší bezpečnostní pojistky, vylepšené ovládání subagentů a novou možnost testovat recenze kódu.
 
-**⭐ Hlavní novinka**
-Nyní můžete v sandboxu na macOS povolit klonování a vytváření Git repozitářů přímo ve vašem projektu pomocí nastavení `sandbox.allowNewRepositories`.
+**⭐ Highlight of the release**
+Nyní můžete použít `/eval-builder` (beta) k otestování příkazu `/code-review` na vašich minulých pull requestech a ověřit, zda úpravy v `REVIEW.md` skutečně vedou k lepším výsledkům.
 
-**Co je nového**
-* **Lepší kontrola:** Claude vás nyní upozorní, pokud při odinstalaci pluginu zůstala zachována tajná data nebo nastavení.
-* **Pokročilé sledování:** Přidali jsme podporu pro OpenTelemetry, která vám pomůže lépe ladit systémové prompty a chyby v trasování.
-* **Stabilita VS Code:** Opravili jsme ztrátu textu při restartu rozšíření a vylepšili reakce na souběžné úpravy souborů.
-* **Opravy sandboxu:** Vyřešili jsme problémy se zápisem do skrytých systémových složek na Linuxu a zlepšili chování macOS keychainu.
+**What's new**
+* **Bezpečnost:** Claude nyní automaticky odmítne smazat (`rm`) váš domovský adresář nebo systémové složky.
+* **Lepší kontrola:** Claude vás upozorní, pokud se pokusí pokračovat v konverzaci pod jiným účtem nebo organizací.
+* **MCP vylepšení:** Podpora pro MCP úlohy (dlouhotrvající úkoly) v subagentech a lepší správa dovedností z MCP serverů.
+* **VS Code:** Přidáno tlačítko „Zobrazit starší zprávy“ a vylepšené vyhledávání v Artifactech podle názvu.
+* **Opravy:** Vyřešeno zamrzání při psaní, vylepšena stabilita subagentů a opraveny chyby při manipulaci s Jupyter notebooky.
 
-**Proč na tom záleží**
-Claude Code je nyní mnohem spolehlivější při práci v komplexních prostředích a méně často vás „vyhodí“ ze soustředění díky opravám chyb, které způsobovaly nechtěné přerušení konverzací nebo ztrátu změn.
+**Why you'll care**
+Práce s Claudem je nyní bezpečnější díky novým ochranným prvkům a díky vylepšenému `/code-review` můžete efektivněji ladit své workflow.
 
-Ať se vám dnes kódování daří!
+Ať se vám dnes skvěle kóduje!
 
 ---
 
-## Claude Code 2.1.346: Smoother workflows and better stability 🚀
+## Claude Code 2.1.347: Smarter safety and better control 🛠️
 
-**TL;DR** — This release brings a massive wave of stability fixes, improved macOS sandbox capabilities, and a more robust VS Code experience.
+**TL;DR** — This release adds critical safety guardrails, refined subagent management, and a new way to test your code review configurations.
 
 **⭐ Highlight of the release**
-We’ve added `sandbox.allowNewRepositories` for macOS, allowing sandboxed commands to clone or create Git repositories directly within your project.
+We’ve introduced `/eval-builder` (beta), allowing you to test `/code-review` against past pull requests to see if changes to your `REVIEW.md` actually improve the feedback you receive.
 
 **What's new**
-* **Cleaner uninstalls:** Added warnings when uninstalling plugins to ensure you don't leave behind secrets or saved options.
-* **Better observability:** New OpenTelemetry support for system prompts and tool details makes debugging your sessions much easier.
-* **VS Code reliability:** Fixed issues where unsent text could be lost on restart and improved how Claude handles concurrent file edits.
-* **Sandbox hardening:** Resolved various edge cases with Git, SSH, and system path access across macOS and Linux.
+* **Safety First:** Claude now refuses to `rm` your home directory or top-level system folders, even if requested in a script.
+* **Context Awareness:** You’ll get a prompt if Claude attempts to continue a session under a different account or organization.
+* **MCP Power:** Long-running MCP tasks are now supported in subagents, and Claude can now search for artifacts by title.
+* **VS Code Updates:** Added a "Show older messages" button for long sessions and improved the speed of the UI.
+* **Reliability:** Fixed numerous bugs, including typing freezes, subagent state issues, and Jupyter notebook cell overwrites.
 
 **Why you'll care**
-We've squashed dozens of pesky bugs that caused Claude to lose context, misinterpret commands, or struggle with large file operations, making your daily coding flow significantly more predictable.
+These updates make Claude Code feel more like a robust development partner, protecting your system while giving you more precision over how it reviews your code.
 
 Happy coding!
 
