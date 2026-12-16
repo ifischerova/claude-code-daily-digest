@@ -23,47 +23,41 @@ GitHub Action (daily cron)
 
 <!-- LATEST:START -->
 
-### Claude Code 2.1.347: Lepší kontrola a chytřejší nástroje 🛠️ | Claude Code 2.1.347: Smarter safety and better control 🛠️
+### Claude Code 2.1.348: Vylepšené ovládání a stabilita 🚀 | Claude Code 2.1.348: Smoother workflows and UI polish 🚀
 
-_Claude Code v2.1.347 — 2026-12-14_
+_Claude Code v2.1.348 — 2026-12-16_
 
-## Claude Code 2.1.347: Lepší kontrola a chytřejší nástroje 🛠️
+## Claude Code 2.1.348: Vylepšené ovládání a stabilita 🚀
 
-**TL;DR** — Tato aktualizace přináší lepší bezpečnostní pojistky, vylepšené ovládání subagentů a novou možnost testovat recenze kódu.
+**TL;DR** — Tato verze přináší desítky oprav stability, nové klávesové zkratky a lepší podporu pro VS Code a vzdálené relace.
 
-**⭐ Highlight of the release**
-Nyní můžete použít `/eval-builder` (beta) k otestování příkazu `/code-review` na vašich minulých pull requestech a ověřit, zda úpravy v `REVIEW.md` skutečně vedou k lepším výsledkům.
+**⭐ Highlight of the release** — Výrazně jsme vylepšili spolehlivost „automatického režimu“ a opravili řadu chyb, které způsobovaly nechtěné přerušení práce nebo chyby při síťové komunikaci.
 
 **What's new**
-* **Bezpečnost:** Claude nyní automaticky odmítne smazat (`rm`) váš domovský adresář nebo systémové složky.
-* **Lepší kontrola:** Claude vás upozorní, pokud se pokusí pokračovat v konverzaci pod jiným účtem nebo organizací.
-* **MCP vylepšení:** Podpora pro MCP úlohy (dlouhotrvající úkoly) v subagentech a lepší správa dovedností z MCP serverů.
-* **VS Code:** Přidáno tlačítko „Zobrazit starší zprávy“ a vylepšené vyhledávání v Artifactech podle názvu.
-* **Opravy:** Vyřešeno zamrzání při psaní, vylepšena stabilita subagentů a opraveny chyby při manipulaci s Jupyter notebooky.
+* **Nové zkratky:** Použijte `Shift+Left` pro výběr textu a `Ctrl+]` pro otevření odkazů v režimu celé obrazovky.
+* **Bezpečnější konfigurace:** Pokud se poškodí soubor `~/.claude.json`, Claude se nyní pokusí o automatickou obnovu ze zálohy.
+* **Lepší VS Code:** Nový vzhled chatu s bublinami a přehlednější správa změn v Gitu.
+* **Opravy:** Vyřešili jsme problémy s pamětí, zasekáváním příkazů na pozadí a chyby při čtení UTF-16 souborů.
 
-**Why you'll care**
-Práce s Claudem je nyní bezpečnější díky novým ochranným prvkům a díky vylepšenému `/code-review` můžete efektivněji ladit své workflow.
+**Why you'll care** — Váš pracovní postup bude díky těmto opravám plynulejší a Claude bude lépe rozumět vašim záměrům bez zbytečných výpadků.
 
-Ať se vám dnes skvěle kóduje!
+Užívejte si kódování s novým Claudem!
 
 ---
 
-## Claude Code 2.1.347: Smarter safety and better control 🛠️
+## Claude Code 2.1.348: Smoother workflows and UI polish 🚀
 
-**TL;DR** — This release adds critical safety guardrails, refined subagent management, and a new way to test your code review configurations.
+**TL;DR** — This release brings dozens of stability fixes, handy new keyboard shortcuts, and a fresh UI update for VS Code.
 
-**⭐ Highlight of the release**
-We’ve introduced `/eval-builder` (beta), allowing you to test `/code-review` against past pull requests to see if changes to your `REVIEW.md` actually improve the feedback you receive.
+**⭐ Highlight of the release** — Massive improvements to auto-mode reliability, ensuring your plans proceed smoothly without being blocked by unnecessary permission triggers or network hiccups.
 
 **What's new**
-* **Safety First:** Claude now refuses to `rm` your home directory or top-level system folders, even if requested in a script.
-* **Context Awareness:** You’ll get a prompt if Claude attempts to continue a session under a different account or organization.
-* **MCP Power:** Long-running MCP tasks are now supported in subagents, and Claude can now search for artifacts by title.
-* **VS Code Updates:** Added a "Show older messages" button for long sessions and improved the speed of the UI.
-* **Reliability:** Fixed numerous bugs, including typing freezes, subagent state issues, and Jupyter notebook cell overwrites.
+* **New shortcuts:** Use `Shift+Left` at an empty prompt to select text and `Ctrl+]` to open links in fullscreen.
+* **Config recovery:** Claude can now automatically restore a damaged `~/.claude.json` from your latest backup instead of exiting.
+* **VS Code improvements:** A new bubble-style chat UI and better integration for reviewing session changes in Git.
+* **Bug squashing:** Resolved issues with background commands hanging, memory leaks, and incorrect handling of UTF-16 files.
 
-**Why you'll care**
-These updates make Claude Code feel more like a robust development partner, protecting your system while giving you more precision over how it reviews your code.
+**Why you'll care** — These changes make Claude Code feel more robust and predictable, letting you focus on building instead of debugging your tools.
 
 Happy coding!
 
