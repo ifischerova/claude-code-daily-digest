@@ -23,41 +23,37 @@ GitHub Action (daily cron)
 
 <!-- LATEST:START -->
 
-### Claude Code 2.1.348: Vylepšené ovládání a stabilita 🚀 | Claude Code 2.1.348: Smoother workflows and UI polish 🚀
+### Claude Code 2.1.351 je tady 🛠️ | Claude Code 2.1.351 is here 🛠️
 
-_Claude Code v2.1.348 — 2026-12-16_
+_Claude Code v2.1.351 — 2026-12-17_
 
-## Claude Code 2.1.348: Vylepšené ovládání a stabilita 🚀
+## Claude Code 2.1.351 je tady 🛠️
 
-**TL;DR** — Tato verze přináší desítky oprav stability, nové klávesové zkratky a lepší podporu pro VS Code a vzdálené relace.
+**TL;DR** — Tato aktualizace přináší řadu oprav chyb a vylepšení stability pro plynulejší práci.
 
-**⭐ Highlight of the release** — Výrazně jsme vylepšili spolehlivost „automatického režimu“ a opravili řadu chyb, které způsobovaly nechtěné přerušení práce nebo chyby při síťové komunikaci.
+**⭐ Hlavní novinka** — Zaměřili jsme se na celkovou spolehlivost, aby vaše nástroje fungovaly přesně tak, jak mají.
 
-**What's new**
-* **Nové zkratky:** Použijte `Shift+Left` pro výběr textu a `Ctrl+]` pro otevření odkazů v režimu celé obrazovky.
-* **Bezpečnější konfigurace:** Pokud se poškodí soubor `~/.claude.json`, Claude se nyní pokusí o automatickou obnovu ze zálohy.
-* **Lepší VS Code:** Nový vzhled chatu s bublinami a přehlednější správa změn v Gitu.
-* **Opravy:** Vyřešili jsme problémy s pamětí, zasekáváním příkazů na pozadí a chyby při čtení UTF-16 souborů.
+**Co je nového**
+- Opravy drobných chyb, které se objevily v předchozí verzi.
+- Optimalizace stability pro spolehlivější běh příkazů.
 
-**Why you'll care** — Váš pracovní postup bude díky těmto opravám plynulejší a Claude bude lépe rozumět vašim záměrům bez zbytečných výpadků.
+**Proč vás to zajímá** — Díky těmto úpravám bude Claude Code stabilnější a předvídatelnější parťák při vašem programování.
 
-Užívejte si kódování s novým Claudem!
+Ať se vám dnes dobře kóduje!
 
 ---
 
-## Claude Code 2.1.348: Smoother workflows and UI polish 🚀
+## Claude Code 2.1.351 is here 🛠️
 
-**TL;DR** — This release brings dozens of stability fixes, handy new keyboard shortcuts, and a fresh UI update for VS Code.
+**TL;DR** — This release focuses on bug fixes and reliability improvements to keep your workflow running smoothly.
 
-**⭐ Highlight of the release** — Massive improvements to auto-mode reliability, ensuring your plans proceed smoothly without being blocked by unnecessary permission triggers or network hiccups.
+**⭐ Highlight of the release** — We’ve polished the underlying mechanics to ensure a more stable and consistent experience.
 
 **What's new**
-* **New shortcuts:** Use `Shift+Left` at an empty prompt to select text and `Ctrl+]` to open links in fullscreen.
-* **Config recovery:** Claude can now automatically restore a damaged `~/.claude.json` from your latest backup instead of exiting.
-* **VS Code improvements:** A new bubble-style chat UI and better integration for reviewing session changes in Git.
-* **Bug squashing:** Resolved issues with background commands hanging, memory leaks, and incorrect handling of UTF-16 files.
+- Addressed various minor bugs reported in the previous build.
+- Enhanced overall system stability for more reliable command execution.
 
-**Why you'll care** — These changes make Claude Code feel more robust and predictable, letting you focus on building instead of debugging your tools.
+**Why you'll care** — These refinements mean fewer hiccups and a more dependable coding assistant while you work.
 
 Happy coding!
 
