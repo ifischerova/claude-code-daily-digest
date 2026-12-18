@@ -23,37 +23,45 @@ GitHub Action (daily cron)
 
 <!-- LATEST:START -->
 
-### Claude Code 2.1.351 je tady 🛠️ | Claude Code 2.1.351 is here 🛠️
+### Claude Code 2.1.352: Vylepšené revize kódu a lepší správa nástrojů 🛠️ | Claude Code 2.1.352: Stacked reviews and refined control 🛠️
 
-_Claude Code v2.1.351 — 2026-12-17_
+_Claude Code v2.1.352 — 2026-12-18_
 
-## Claude Code 2.1.351 je tady 🛠️
+## Claude Code 2.1.352: Vylepšené revize kódu a lepší správa nástrojů 🛠️
 
-**TL;DR** — Tato aktualizace přináší řadu oprav chyb a vylepšení stability pro plynulejší práci.
+**TL;DR** — Nová verze přináší podporu pro hromadné revize kódu napříč větvemi, lepší správu pluginů a řadu oprav pro hladší vývojářský zážitek.
 
-**⭐ Hlavní novinka** — Zaměřili jsme se na celkovou spolehlivost, aby vaše nástroje fungovaly přesně tak, jak mají.
+**⭐ Highlight of the release**
+Nyní můžete použít `/code-review --stack` pro revizi celé řady navazujících větví najednou. Claude automaticky seskupí nálezy podle větví a při použití `--comment` je rozešle do příslušných pull requestů.
 
-**Co je nového**
-- Opravy drobných chyb, které se objevily v předchozí verzi.
-- Optimalizace stability pro spolehlivější běh příkazů.
+**What's new**
+* **Chytřejší správa:** Nastavení nyní umožňuje definovat pravidla (deny/ask) pro konkrétní parametry MCP nástrojů.
+* **Organizační kontrola:** Správci mohou uživatele přesměrovat na ověřené kopie pluginů z vlastního marketplace.
+* **Lepší přehled:** Příkaz `/diff` nově podporuje karty pro více repozitářů v jedné relaci.
+* **Výkon a stabilita:** Rychlý režim (`/fast`) je dostupný pro modely Opus 5.5 a Fable na Google Cloud, přibyla podpora Rustu pro `claude-api` a opravena byla řada chyb v chování terminálu i VS Code.
 
-**Proč vás to zajímá** — Díky těmto úpravám bude Claude Code stabilnější a předvídatelnější parťák při vašem programování.
+**Why you'll care**
+Vaše workflow bude díky podpoře stacked PRs a robustnější správě nastavení mnohem čistší a méně náchylné k chybám.
 
-Ať se vám dnes dobře kóduje!
+Ať se vám dnes v kódu daří!
 
 ---
 
-## Claude Code 2.1.351 is here 🛠️
+## Claude Code 2.1.352: Stacked reviews and refined control 🛠️
 
-**TL;DR** — This release focuses on bug fixes and reliability improvements to keep your workflow running smoothly.
+**TL;DR** — This release introduces stacked branch reviews, enhanced MCP tool configuration, and a wide range of stability fixes to streamline your development flow.
 
-**⭐ Highlight of the release** — We’ve polished the underlying mechanics to ensure a more stable and consistent experience.
+**⭐ Highlight of the release**
+The new `/code-review --stack` command allows you to review a branch along with its stacked dependencies in one go, with findings grouped by branch or posted as individual PR comments.
 
 **What's new**
-- Addressed various minor bugs reported in the previous build.
-- Enhanced overall system stability for more reliable command execution.
+* **Granular Control:** You can now set `deny` or `ask` rules for specific parameters within MCP tools (e.g., restricting repository access).
+* **Plugin Management:** Organizations can now redirect users to vetted plugin versions from a managed marketplace while preserving settings.
+* **Improved Navigation:** `/diff` now uses tabs to manage multiple repositories within a single session.
+* **Performance & Polish:** Fast mode is now available for Opus 5.5 and Fable on Google Cloud, Rust support is integrated into `claude-api`, and we've squashed dozens of bugs across the CLI, VS Code, and web sessions.
 
-**Why you'll care** — These refinements mean fewer hiccups and a more dependable coding assistant while you work.
+**Why you'll care**
+These updates make working with complex branch structures and shared tool configurations significantly more reliable and intuitive.
 
 Happy coding!
 
