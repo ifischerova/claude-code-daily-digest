@@ -23,45 +23,43 @@ GitHub Action (daily cron)
 
 <!-- LATEST:START -->
 
-### Claude Code 2.1.352: Vylepšené revize kódu a lepší správa nástrojů 🛠️ | Claude Code 2.1.352: Stacked reviews and refined control 🛠️
+### Claude Code 2.1.353: Vylepšené ovládání a přehlednější rozhraní ✨ | Claude Code 2.1.353: Enhanced controls and polish 🚀
 
-_Claude Code v2.1.352 — 2026-12-18_
+_Claude Code v2.1.353 — 2026-12-19_
 
-## Claude Code 2.1.352: Vylepšené revize kódu a lepší správa nástrojů 🛠️
+## Claude Code 2.1.353: Vylepšené ovládání a přehlednější rozhraní ✨
 
-**TL;DR** — Nová verze přináší podporu pro hromadné revize kódu napříč větvemi, lepší správu pluginů a řadu oprav pro hladší vývojářský zážitek.
+**TL;DR** — Nejnovější verze přináší podporu pro MCP nástroje, lepší kontrolu nad sandboxem a řadu oprav pro hladší vývojářský zážitek.
 
-**⭐ Highlight of the release**
-Nyní můžete použít `/code-review --stack` pro revizi celé řady navazujících větví najednou. Claude automaticky seskupí nálezy podle větví a při použití `--comment` je rozešle do příslušných pull requestů.
+**⭐ Highlight of the release** — MCP (Model Context Protocol) servery jsou nyní plně dostupné, což vám umožní snadno propojit Claude Code s vašimi vlastními nástroji a daty.
 
 **What's new**
-* **Chytřejší správa:** Nastavení nyní umožňuje definovat pravidla (deny/ask) pro konkrétní parametry MCP nástrojů.
-* **Organizační kontrola:** Správci mohou uživatele přesměrovat na ověřené kopie pluginů z vlastního marketplace.
-* **Lepší přehled:** Příkaz `/diff` nově podporuje karty pro více repozitářů v jedné relaci.
-* **Výkon a stabilita:** Rychlý režim (`/fast`) je dostupný pro modely Opus 5.5 a Fable na Google Cloud, přibyla podpora Rustu pro `claude-api` a opravena byla řada chyb v chování terminálu i VS Code.
+* **Lepší interakce:** Přidána klávesová zkratka `ctrl+x d` pro rychlé zamítnutí blokovaného příkazu a přechod na další úkol.
+* **Vizuální vylepšení:** V terminálech jako Ghostty či kitty nyní uvidíte náhledy obrázků a tooltipy u odkazů.
+* **Chytřejší sandbox:** Opravena chyba, která občas neoprávněně blokovala přístup k síti, a vylepšeno zobrazení důvodů zamítnutí příkazu.
+* **Diagnostika:** Příkaz `claude doctor` nyní lépe odhalí problémy s nastavením oprávnění a nekompatibilními cestami.
 
 **Why you'll care**
-Vaše workflow bude díky podpoře stacked PRs a robustnější správě nastavení mnohem čistší a méně náchylné k chybám.
+Claude Code je zase o kus stabilnější a intuitivnější – ať už jde o práci s externími daty přes MCP, nebo o méně „boje“ se zabezpečením sandboxu při běžném kódování.
 
-Ať se vám dnes v kódu daří!
+Šťastné kódování!
 
 ---
 
-## Claude Code 2.1.352: Stacked reviews and refined control 🛠️
+## Claude Code 2.1.353: Enhanced controls and polish 🚀
 
-**TL;DR** — This release introduces stacked branch reviews, enhanced MCP tool configuration, and a wide range of stability fixes to streamline your development flow.
+**TL;DR** — This release brings general availability for MCP servers, improved sandbox management, and a massive list of fixes for a smoother workflow.
 
-**⭐ Highlight of the release**
-The new `/code-review --stack` command allows you to review a branch along with its stacked dependencies in one go, with findings grouped by branch or posted as individual PR comments.
+**⭐ Highlight of the release** — MCP (Model Context Protocol) server support is now generally available, allowing you to seamlessly connect Claude Code with your custom tools and data.
 
 **What's new**
-* **Granular Control:** You can now set `deny` or `ask` rules for specific parameters within MCP tools (e.g., restricting repository access).
-* **Plugin Management:** Organizations can now redirect users to vetted plugin versions from a managed marketplace while preserving settings.
-* **Improved Navigation:** `/diff` now uses tabs to manage multiple repositories within a single session.
-* **Performance & Polish:** Fast mode is now available for Opus 5.5 and Fable on Google Cloud, Rust support is integrated into `claude-api`, and we've squashed dozens of bugs across the CLI, VS Code, and web sessions.
+* **Faster workflow:** Use `ctrl+x d` to quickly deny a blocked site/command and jump straight to the next prompt.
+* **Visual polish:** Added image thumbnails and hover tooltips for links in supported terminals (Ghostty/kitty).
+* **Smarter sandbox:** Fixed a regression that caused over-aggressive network blocking and improved how permission prompts explain why a command was stopped.
+* **Better diagnostics:** `claude doctor` now provides clearer warnings for configuration issues and managed settings.
 
 **Why you'll care**
-These updates make working with complex branch structures and shared tool configurations significantly more reliable and intuitive.
+With better MCP integration and a more refined UI, Claude Code feels more like a natural extension of your terminal, letting you focus on building rather than troubleshooting the tool itself.
 
 Happy coding!
 
