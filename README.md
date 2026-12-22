@@ -23,45 +23,39 @@ GitHub Action (daily cron)
 
 <!-- LATEST:START -->
 
-### Claude Code 2.1.353: Vylepšené ovládání a přehlednější rozhraní ✨ | Claude Code 2.1.353: Enhanced controls and polish 🚀
+### Drobné opravy pro hladší kódování 🛠️ | Smoother coding with latest fixes 🛠️
 
-_Claude Code v2.1.353 — 2026-12-19_
+_Claude Code v2.1.355 — 2026-12-22_
 
-## Claude Code 2.1.353: Vylepšené ovládání a přehlednější rozhraní ✨
+## Drobné opravy pro hladší kódování 🛠️
 
-**TL;DR** — Nejnovější verze přináší podporu pro MCP nástroje, lepší kontrolu nad sandboxem a řadu oprav pro hladší vývojářský zážitek.
+**TL;DR** — Dnešní aktualizace se zaměřuje na stabilitu a celkové vyladění vašeho prostředí.
 
-**⭐ Highlight of the release** — MCP (Model Context Protocol) servery jsou nyní plně dostupné, což vám umožní snadno propojit Claude Code s vašimi vlastními nástroji a daty.
+**⭐ Hlavní novinka** — Pod kapotou jsme provedli řadu oprav, díky kterým je práce s Claude Code spolehlivější.
 
-**What's new**
-* **Lepší interakce:** Přidána klávesová zkratka `ctrl+x d` pro rychlé zamítnutí blokovaného příkazu a přechod na další úkol.
-* **Vizuální vylepšení:** V terminálech jako Ghostty či kitty nyní uvidíte náhledy obrázků a tooltipy u odkazů.
-* **Chytřejší sandbox:** Opravena chyba, která občas neoprávněně blokovala přístup k síti, a vylepšeno zobrazení důvodů zamítnutí příkazu.
-* **Diagnostika:** Příkaz `claude doctor` nyní lépe odhalí problémy s nastavením oprávnění a nekompatibilními cestami.
+**Co je nového**
+* Opravy chyb, které způsobovaly občasné záseky.
+* Obecná vylepšení stability pro plynulejší zážitek.
 
-**Why you'll care**
-Claude Code je zase o kus stabilnější a intuitivnější – ať už jde o práci s externími daty přes MCP, nebo o méně „boje“ se zabezpečením sandboxu při běžném kódování.
+**Proč vás to bude zajímat** — Váš nástroj bude zase o něco stabilnější, takže se můžete plně soustředit na psaní skvělého kódu.
 
-Šťastné kódování!
+Ať se vám dnes daří tvořit úžasné věci!
 
 ---
 
-## Claude Code 2.1.353: Enhanced controls and polish 🚀
+## Smoother coding with latest fixes 🛠️
 
-**TL;DR** — This release brings general availability for MCP servers, improved sandbox management, and a massive list of fixes for a smoother workflow.
+**TL;DR** — This update focuses on under-the-hood stability and reliability improvements.
 
-**⭐ Highlight of the release** — MCP (Model Context Protocol) server support is now generally available, allowing you to seamlessly connect Claude Code with your custom tools and data.
+**⭐ Highlight of the release** — We've squashed several bugs to ensure your development flow remains uninterrupted.
 
 **What's new**
-* **Faster workflow:** Use `ctrl+x d` to quickly deny a blocked site/command and jump straight to the next prompt.
-* **Visual polish:** Added image thumbnails and hover tooltips for links in supported terminals (Ghostty/kitty).
-* **Smarter sandbox:** Fixed a regression that caused over-aggressive network blocking and improved how permission prompts explain why a command was stopped.
-* **Better diagnostics:** `claude doctor` now provides clearer warnings for configuration issues and managed settings.
+* Fixed minor bugs that could cause unexpected behavior.
+* General reliability improvements for a more consistent experience.
 
-**Why you'll care**
-With better MCP integration and a more refined UI, Claude Code feels more like a natural extension of your terminal, letting you focus on building rather than troubleshooting the tool itself.
+**Why you'll care** — Your toolchain just got a bit more robust, letting you stay in the zone without worrying about glitches.
 
-Happy coding!
+Happy coding, and enjoy the smoother experience!
 
 <!-- LATEST:END -->
 
