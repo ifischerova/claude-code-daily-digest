@@ -23,39 +23,41 @@ GitHub Action (daily cron)
 
 <!-- LATEST:START -->
 
-### Drobné opravy pro hladší kódování 🛠️ | Smoother coding with latest fixes 🛠️
+### Vylepšení stability pro Claude Code 🛠️ | Stability improvements for Claude Code 🛠️
 
-_Claude Code v2.1.355 — 2026-12-22_
+_Claude Code v2.1.357 — 2026-12-23_
 
-## Drobné opravy pro hladší kódování 🛠️
+## Vylepšení stability pro Claude Code 🛠️
 
-**TL;DR** — Dnešní aktualizace se zaměřuje na stabilitu a celkové vyladění vašeho prostředí.
+**TL;DR** – Tato aktualizace přináší důležité opravy chyb a celkové zvýšení spolehlivosti systému.
 
-**⭐ Hlavní novinka** — Pod kapotou jsme provedli řadu oprav, díky kterým je práce s Claude Code spolehlivější.
+**⭐ Hlavní novinka** – Zaměřili jsme se na stabilitu, aby se vám s Claude Code pracovalo ještě plynuleji.
 
 **Co je nového**
-* Opravy chyb, které způsobovaly občasné záseky.
-* Obecná vylepšení stability pro plynulejší zážitek.
+* Opravy drobných chyb, které mohly způsobovat neočekávané chování.
+* Optimalizace vnitřních procesů pro spolehlivější běh příkazů.
 
-**Proč vás to bude zajímat** — Váš nástroj bude zase o něco stabilnější, takže se můžete plně soustředit na psaní skvělého kódu.
+**Proč vás to bude zajímat**
+S touto verzí bude váš vývojový proces stabilnější a bez zbytečného přerušování.
 
-Ať se vám dnes daří tvořit úžasné věci!
+Ať se vám dnes daří psát skvělý kód!
 
 ---
 
-## Smoother coding with latest fixes 🛠️
+## Stability improvements for Claude Code 🛠️
 
-**TL;DR** — This update focuses on under-the-hood stability and reliability improvements.
+**TL;DR** – This release focuses on squashing bugs and making Claude Code more reliable.
 
-**⭐ Highlight of the release** — We've squashed several bugs to ensure your development flow remains uninterrupted.
+**⭐ Highlight of the release** – We’ve tightened up the internals to ensure a smoother, more dependable experience while you code.
 
 **What's new**
-* Fixed minor bugs that could cause unexpected behavior.
-* General reliability improvements for a more consistent experience.
+* Fixed various bugs that were causing minor hiccups.
+* Reliability improvements to keep your workflow running without interruptions.
 
-**Why you'll care** — Your toolchain just got a bit more robust, letting you stay in the zone without worrying about glitches.
+**Why you'll care**
+Because a more stable tool means you can spend less time troubleshooting and more time building.
 
-Happy coding, and enjoy the smoother experience!
+Happy coding, and enjoy the smoother ride!
 
 <!-- LATEST:END -->
 
