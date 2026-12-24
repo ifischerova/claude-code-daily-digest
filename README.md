@@ -23,41 +23,43 @@ GitHub Action (daily cron)
 
 <!-- LATEST:START -->
 
-### Vylepšení stability pro Claude Code 🛠️ | Stability improvements for Claude Code 🛠️
+### Chytřejší mazání v Git Bash na Windows 🧹 | Smarter file cleanup for Windows Git Bash 🧹
 
-_Claude Code v2.1.357 — 2026-12-23_
+_Claude Code v2.1.358 — 2026-12-24_
 
-## Vylepšení stability pro Claude Code 🛠️
+## Chytřejší mazání v Git Bash na Windows 🧹
 
-**TL;DR** – Tato aktualizace přináší důležité opravy chyb a celkové zvýšení spolehlivosti systému.
+**TL;DR** — Claude Code nyní lépe rozumí příkazům pro mazání souborů v prostředí Git Bash na Windows.
 
-**⭐ Hlavní novinka** – Zaměřili jsme se na stabilitu, aby se vám s Claude Code pracovalo ještě plynuleji.
+**⭐ Hlavní novinka**
+Claude Code už nebude zbytečně váhat nebo odmítat provedení příkazů typu `rm -rf *` v rámci zřetězených příkazů v Git Bash.
 
 **Co je nového**
-* Opravy drobných chyb, které mohly způsobovat neočekávané chování.
-* Optimalizace vnitřních procesů pro spolehlivější běh příkazů.
+* Vylepšili jsme automatický režim, aby správně rozpoznal cíle mazání i v komplexnějších skriptech.
+* Claude nyní bezpečněji a sebejistěji provádí příkazy jako `cd out && rm -rf *` bez nutnosti vás ručně zastavovat.
 
-**Proč vás to bude zajímat**
-S touto verzí bude váš vývojový proces stabilnější a bez zbytečného přerušování.
+**Proč vás to zajímá**
+Ušetříte čas při čištění sestavení a údržbě projektu, protože Claude vás nebude zbytečně přerušovat u rutinních úkolů.
 
-Ať se vám dnes daří psát skvělý kód!
+Užijte si plynulejší kódování!
 
 ---
 
-## Stability improvements for Claude Code 🛠️
+## Smarter file cleanup for Windows Git Bash 🧹
 
-**TL;DR** – This release focuses on squashing bugs and making Claude Code more reliable.
+**TL;DR** — Claude Code is now much smoother at handling file deletion commands within Git Bash on Windows.
 
-**⭐ Highlight of the release** – We’ve tightened up the internals to ensure a smoother, more dependable experience while you code.
+**⭐ Highlight of the release**
+Claude Code now intelligently recognizes and executes cleanup commands like `rm -rf *` inside chained shell scripts without unnecessary hesitation.
 
 **What's new**
-* Fixed various bugs that were causing minor hiccups.
-* Reliability improvements to keep your workflow running without interruptions.
+* Improved the auto mode to correctly identify deletion targets in Git Bash environments.
+* Claude will no longer block or ask for confirmation on standard cleanup patterns like `cd out && rm -rf *`.
 
 **Why you'll care**
-Because a more stable tool means you can spend less time troubleshooting and more time building.
+Your build and maintenance tasks will run much faster now that Claude can handle routine file cleanup tasks without interrupting your flow.
 
-Happy coding, and enjoy the smoother ride!
+Happy coding!
 
 <!-- LATEST:END -->
 
